@@ -1,4 +1,4 @@
-# Softwaretechnik Projekt  WS19 20_framework
+# Softwaretechnik Projekt  WS19/20_framework
 
 | Arbeitstitel | SWT-P SS 2019 Holo |
 |------------- | -------------- |
