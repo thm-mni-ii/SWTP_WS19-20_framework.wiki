@@ -1,6 +1,6 @@
 # Softwaretechnik Projekt  WS19/20_framework
 
-| Arbeitstitel | SWT-P SS 2019 Holo |
+| Arbeitstitel | SWT-P WS19/20_framework |
 |------------- | -------------- |
 | Betreuer     | Dennis Priefer, Leon Peuling, Juri Helmut
 | Scrum Master | Eyad Hamed
