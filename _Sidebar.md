@@ -10,7 +10,7 @@
 ## Sprints
 - [Ablauf](https://github.com/JannikWinter/SWT-P_SS_19_Social/wiki/Ablauf)
 - [Mockups](https://github.com/JannikWinter/SWT-P_SS_19_Social/wiki/Mockups)
-1. [15. Oktober - 28. Oktober](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/1.-Sprint-(15-bis-28-Oktober)
+1. [15. Oktober - 28. Oktober](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/1.-Sprint-(15-bis-28-Oktober))
 1. [29. Oktober - 11. November](https://github.com/JannikWinter/SWT-P_SS_19_Social/wiki/Sprint-2)
 1. [12. November - 26. November](https://github.com/JannikWinter/SWT-P_SS_19_Social/wiki/Sprint-3)
 1. [07. Juni - 20. Juni](https://github.com/JannikWinter/SWT-P_SS_19_Social/wiki/Sprint-4)
