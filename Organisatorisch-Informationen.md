@@ -3,7 +3,7 @@
 
 **Scrum Master:**      Eyad Hamed
 
-**Team-Mitglieder:**   Mohamad Kattaa, Mohammad Azem, Mohammad Alyasaqi, Eyad Hamed
+**Team-Mitglieder:**   Mohamad Kattaa, Mohammad Azem, Mohammad Alyasaqi und Eyad Hamed
 
 ***
 
