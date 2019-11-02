@@ -1,14 +1,21 @@
 # Inhalt
 
 ## Allgemeine Info:
+* [Idee vom Projekt](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Idee-vom-Projekt)
 * [Organisatorisch](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Organisatorisch-Informationen)
 * [Unser Git-repository](https://github.com/thm-mni-ii/SWTP_WS19-20_framework)
-* [Idee vom Projekt](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Idee-vom-Projekt)
 
 ## Überblick über das Projekt
 * [Pflichtenheft](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Pflichtenheft)
 * [Ablauf]()
 
+## Issues
+* [Chat System]()
+* [Login System]()
+* [Server Configuration]()
+* [Database]()
+* [Lobby]()
+* [Party System]()
 
 ## Sprints
 1. [15. Okt. - 28. Okt.](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/1.-Sprint-(15.-bis-28.-Oktober))
@@ -23,11 +30,3 @@
 ## Dokumentation
 * [Verwendung von Mirror](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Verwendung-von-Mirror)
 * [Mockups]()
-
-## Issues
-* [Chat System]()
-* [Login System]()
-* [Server Configuration]()
-* [Database]()
-* [Lobby]()
-* [Party System]()
