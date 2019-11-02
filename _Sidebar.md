@@ -7,7 +7,7 @@
 
 ## Überblick über das Projekt
 * [Pflichtenheft](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Pflichtenheft)
-- [Ablauf]()
+* [Ablauf]()
 
 
 ## Sprints
@@ -22,4 +22,12 @@
 
 ## Dokumentation
 * [Verwendung von Mirror](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Verwendung-von-Mirror)
-- [Mockups]()
+* [Mockups]()
+
+## Issues
+* [Chat System]()
+* [Login System]()
+* [Server Configuration]()
+* [Database]()
+* [Lobby]()
+* [Party System]()
