@@ -4,7 +4,7 @@
 * [Idee vom Projekt](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Idee-vom-Projekt)
 * [Pflichtenheft](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Pflichtenheft)
 * [Ablauf]()
-* [Unser Git-repository](https://github.com/thm-mni-ii/SWTP_WS19-20_framework)
+* [Unser Git-Repository](https://github.com/thm-mni-ii/SWTP_WS19-20_framework)
 
 ## Issues
 * [Chat System]()
