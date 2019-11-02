@@ -6,5 +6,5 @@ Es wird ein Lobby System für das Game entwickelt, welches folgenden Funktionali
 * Chat System (Gruppen-und-einzel Chat System)
 * Client-Server Networking System: Alles rund um Networking wird mithilfe von [Mirror](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Verwendung-von-Mirror) verwendet, um die Network-Komponente zwischen dem Server und Clients verwalten zu können.
 
-Alle andere Funktionalitäten werden im nachhinein hinzugefügt.
+Alle andere Funktionalitäten werden im Nachhinein hinzugefügt.
 
