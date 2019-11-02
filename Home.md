@@ -1,4 +1,4 @@
-# Willkommen zu unserem SWTP_WS19-20_framework wiki!
+## Willkommen zu unserem SWTP_WS19-20_framework wiki!
 
 Das Wiki beinhaltet alle Informationen, um das Projekt besser zu verstehen, in der Zukunft weiter zu entwickeln oder bearbeiten.
 Wir haben das Wiki in vieren Bereichen geteilt (Allgemein, Überblick übers Projekt, Spritsliste und am Ende die Dokumentation), Die befinden sich über die Auflistung rechts.
@@ -6,7 +6,7 @@ Wir haben das Wiki in vieren Bereichen geteilt (Allgemein, Überblick übers Pro
 Unter Dokumentation finden Sie alle Pages sukzessiv aufgelistet je nach Verwendung von Technologien in unserem Projekt.
 
 
-## Issues, Projects und Branches:
+## Issues, Projects:
 
 Unter Issues befinden sich die Projektteile, woran wir arbeiten. Jedes Issue ist im Project als BasicKanaban Board erstellt, um bessere Überblick über die ganze Aufgaben zu haben.
 
@@ -16,7 +16,7 @@ Unter Issues befinden sich die Projektteile, woran wir arbeiten. Jedes Issue ist
 * Done: die erledigten Aufgaben.
 * Weiterentwicklung: Ideen für die Weiterentwicklung fürs Projekt
 
-### Branches:
+## Branches:
 In unserem Projekt verwenden wir 2 verschiedene Arten von Branches:
 * Masterbranch
 * Issuebranches
