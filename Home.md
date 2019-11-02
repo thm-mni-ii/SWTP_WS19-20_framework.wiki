@@ -1,7 +1,7 @@
 ## Willkommen zu unserem SWTP_WS19-20_framework wiki!
 
 Das Wiki beinhaltet alle Informationen, um das Projekt besser zu verstehen, in der Zukunft weiter zu entwickeln oder bearbeiten.
-Wir haben das Wiki in vieren Bereichen geteilt (Allgemeine Info übers Projekt, Issues, Spritsliste und die Dokumentation), Die befinden sich über die Auflistung rechts.
+Wir haben das Wiki in vieren Bereichen geteilt (Allgemeine Info übers Projekt, Issues, Spritsliste und die Dokumentation), Die befinden sich über die Auflistung rechts. Am Besten fangen Sie bei (Idee vom Projekt) an.
 
 Unter Dokumentation finden Sie alle Pages sukzessiv aufgelistet je nach Verwendung von Technologien in unserem Projekt.
 Zuerst geht es rund um das Networking unter Mirror und was die anbietet.
