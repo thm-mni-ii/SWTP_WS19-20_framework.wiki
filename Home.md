@@ -4,7 +4,7 @@ Das Wiki beinhaltet alle Informationen, um das Projekt besser zu verstehen, in d
 Wir haben das Wiki in vieren Bereichen geteilt (Allgemein, Überblick übers Projekt, Spritsliste und am Ende die Dokumentation), Die befinden sich über die Auflistung rechts.
 
 Unter Dokumentation finden Sie alle Pages sukzessiv aufgelistet je nach Verwendung von Technologien in unserem Projekt.
-
+Zuerst geht es rund um das Networking unter Mirror und was die anbietet.
 
 ## Issues, Projects:
 
