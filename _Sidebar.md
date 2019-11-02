@@ -1,11 +1,12 @@
-# Inhaltverzeichnis
+# Inhaltsverzeichnis
 
-## Allgemeines
+## Allgemeine Info:
 * [Organisatorisch Informationen](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Organisatorisch-Informationen)
 * [Unser Git-repository](https://github.com/thm-mni-ii/SWTP_WS19-20_framework)
 * [Idee vom Projekt](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Idee-vom-Projekt)
 
-## Überblick über das ganze Projekt
+## Überblick über das Projekt
+* [Pflichtenheft](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Pflichtenheft)
 
 ## Sprints
 - [Ablauf]()
