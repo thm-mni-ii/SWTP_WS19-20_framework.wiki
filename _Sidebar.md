@@ -7,10 +7,10 @@
 
 ## Überblick über das Projekt
 * [Pflichtenheft](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Pflichtenheft)
+- [Ablauf]()
+
 
 ## Sprints
-- [Ablauf]()
-- [Mockups]()
 1. [15. Okt. - 28. Okt.](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/1.-Sprint-(15.-bis-28.-Oktober))
 1. [29. Okt. - 11. Nov.](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/2.-Sprint-(29.-Okt.-bis-11.-Nov.))
 1. [12. Nov. - 25. Nov.](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/3.-Sprint-(12.-Nov.-bis-25.-Nov.))
@@ -22,4 +22,4 @@
 
 ## Dokumentation
 * [Verwendung von Mirror](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Verwendung-von-Mirror)
-
+- [Mockups]()
