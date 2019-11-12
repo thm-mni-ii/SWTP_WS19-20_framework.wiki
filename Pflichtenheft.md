@@ -22,3 +22,6 @@ Wenn ein Spieler ein Spiel startet , soll ein neuen Raum mit einem eindeutigen R
 erstellt werden. 
 Für jeden Raum soll ein separates Chat existieren , in der nur die Spieler in dem gleichen Raum chatten können. Nur derjenige, der das Spiel erstellt hat, darf das Spiel starten.
 Der Zugang zu einem erstellten Spiel erfolgt über die Raum-Name
+
+## Modular Erweiterbar:
+Das Spiel-system soll besondere Flexibilität für individuelle Funktionsanforderungen erlauben. Das heißt , zukünftige Funktionalitäten sollen hinzugefügt werden können , ohne dass die anderen Funktionen beeinflusst werden.
