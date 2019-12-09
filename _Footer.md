@@ -4,4 +4,4 @@
 [Muhamad Azem](https://github.com/Azem7)  
 [Mohammad Alyasaqi](https://github.com/MAlyasaqi)
 
-Da wir keine Muttersprachler sind, schreibt uns bitte [hier](mailto:eyad.hamed@mni.thm.de) an, Wenn ihr Rechtschreib-, oder sonstige Fehler findet.
+Da wir keine Muttersprachler sind, schreibt uns bitte [hier](mailto:eyad.hamed@mni.thm.de) an, wenn ihr Rechtschreib- oder sonstige Fehler findet.
