@@ -6,12 +6,12 @@
 * [Unser Git-Repository](https://github.com/thm-mni-ii/SWTP_WS19-20_framework)
 
 ## Issues
-* [Chat System]()
-* [Login System]()
-* [Server Configuration]()
-* [Database]()
-* [Lobby]()
-* [Party System]()
+* [Server Configuration](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/issues/1)
+* [Chat System](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/issues/5)
+* [Login System](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/issues/5)
+* [Database](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/issues/7)
+* [Lobby](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/issues/8)
+* [Party System](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/issues/9)
 
 ## Sprints
 1. [15. Okt. - 28. Okt.](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/1.-Sprint-(15.-bis-28.-Oktober))
