@@ -26,4 +26,4 @@
 ## Dokumentation
 * [Verwendung von Mirror](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Verwendung-von-Mirror)
 * [Mockups](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Mockups)
-* [Firebase](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Firebase-Datenbank)
+* [Firebase Datenbank](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Firebase-Datenbank)
