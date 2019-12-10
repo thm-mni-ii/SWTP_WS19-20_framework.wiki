@@ -1,4 +1,4 @@
-# Idee vom Projekt
+# Idee des Projektes
 In diesem Projekt, geht es darum, dass wir ein funktionierbares* Plattform für ein Multiplayer Networ-Spiel zu entwickeln, um die andere Gruppe (Game) das Plattform als Basis für ihr Spiel verwenden zu können.
 
 Funktionierbares Plattform versteht man, dass das Plattform alle Systemanforderungen erfüllt sind und einwandfrei funktioniert.
