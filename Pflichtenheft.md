@@ -32,9 +32,11 @@ Nach dem korrekten Ausfüllen der Feldern klickt der Spieler auf "Register", dan
 Nun kann sich der Spieler im Spiel einloggen , danach kommt er in die Lobby, wo sich folgende Elemente befinden:
 1.	Der Spieler als 3D Symbol (ein
 1. Campus 3D (von der THM Gießen)
-2.	Eine Server-Liste rechts
-3.	der Name des Players unten rechts
-4.	Log-out Button unten rechts
+2.	Beleuchtende Sterne neben den Gebäuden: Hier sammeln sich die Spieler um ein Spiel zu starten. Mindestens
+müssen 3 Spieler geben, die sich für ein Modul interessieren. 
+3.	der Name des Players steht auf seinem 3D Symbol.
+4.	Log-out Button oben rechts
+1.      Unten Rechts befindet sich das Score vom Spieler
 
 Im Chat-Fenster können die Spieler vor dem Spiel zusammen chatten, wenn sie in einen Raum das Spiel starten, wird ein neues leeres Chat-Fenster erstellt.
 Oben bei "logout" kann der Spieler das Lobby verlassen und zurück zum Login/Registrieren kehren.
@@ -44,7 +46,8 @@ Jeder Spieler soll ein separates Spiel starten können, und in ein (schon von ei
 Wenn ein Spieler ein Spiel startet , soll ein neuen Raum mit einem eindeutigen Raum-Id
 erstellt werden. 
 Für jeden Raum soll ein separates Chat existieren , in der nur die Spieler in dem gleichen Raum chatten können. Nur derjenige, der das Spiel erstellt hat, darf das Spiel starten.
-Der Zugang zu einem erstellten Spiel erfolgt über die Raum-Name
+Der Zugang zu einem erstellten Spiel erfolgt über die Raum-Name.
+Solange das Spiel startet, dürfen keine Spieler mehr das Spiel beitreten, bis das Spiel zu Ende ist.
 
 ## 4. Modular Erweiterbar:
 Das Spiel-System soll besondere Flexibilität für individuelle Funktionsanforderungen erlauben. Das heißt , zukünftige Funktionalitäten sollen hinzugefügt werden können , ohne dass die anderen Funktionen beeinflusst werden.
