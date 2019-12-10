@@ -23,7 +23,8 @@
 1. [07. Jan. - 20. Jan.](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/7.-Sprint-(07.-Jan.-bis-20.-Jan.))
 1. [21. Jan. - 25. Feb.](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/8.-Sprint-(21.-Jan.-bis-25.-Feb.))
 
-## Dokumentation
+## Docs:
 * [Verwendung von Mirror](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Verwendung-von-Mirror)
 * [Mockups](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Mockups)
 * [Firebase Datenbank](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Firebase-Datenbank)
+* [Licences und References](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Licences-und-References)
