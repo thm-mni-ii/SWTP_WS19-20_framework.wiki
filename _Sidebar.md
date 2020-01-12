@@ -20,8 +20,7 @@
 1. [12. Nov. - 25. Nov.](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/3.-Sprint-(12.-Nov.-bis-25.-Nov.))
 1. [26. Nov. - 09. Dez.](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/4.-Sprint-(26.-Nov.-bis-09.-Dez.))
 1. [10. Dez. - 23. Dez.](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/5.-Sprint-(10.-Dez.-bis-23.-Dez.))
-1. [24. Dez. - 14. Jan.](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/6.-Sprint-(24.-Dez.-bis-06.-Jan.))
-1. [15. Jan. - 28. Jan.](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/7.-Sprint-(07.-Jan.-bis-20.-Jan.))
+
 
 
 ## Mehr Info.:
