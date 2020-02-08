@@ -1,31 +1,27 @@
 # Inhalt
-
 ## Allgemeine Info übers Projekt:
 * [Idee des Projektes](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Idee-des-Projektes)
 * [Pflichtenheft](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Pflichtenheft)
 * [Unser Git-Repository](https://github.com/thm-mni-ii/SWTP_WS19-20_framework)
 * [Dokumentation](https://thm-mni-ii.github.io/SWTP_WS19-20_framework/)
-* [Framework-Katalog] ()
+* [Framework-Katalog]()
 
-## Server Konfiguration
+## Detaillierte Erklärung
+### Server Konfiguration
 * [Aufbau des Servers]()
 * [Konfiguration]()
-
-## Authentifikation und das Login-System
+### Authentifikation und das Login-System
 * [Wie kann ich mich einloggen?]()
 * [Aufbau des Login-Systems]()
 * [Wie es programmiert wurde]()
-
-## Chat
+### Chat
 * [Aufbau des Chats]()
 * [Wie es programmiert wurde]()
-
-## Die Lobby
+### Die Lobby
 * [Design]()
 * [Aufbau des Lobbys]()
 * [Wie es programmiert wurde]()
-
-## Das Party-System
+### Das Party-System
 * [Aufbau des Partysystems]()
 * [Wie es programmiert wurde]()
 
