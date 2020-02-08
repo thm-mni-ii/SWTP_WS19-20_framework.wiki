@@ -28,4 +28,5 @@
 * [Verwendung von Mirror](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Verwendung-von-Mirror)
 * [Mockups](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Mockups)
 * [Firebase Datenbank](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Firebase-Datenbank)
+* [Chat-System Funktionalitäten](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Chat-im-Lobby)
 * [Licences und References](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Licences-und-References)
