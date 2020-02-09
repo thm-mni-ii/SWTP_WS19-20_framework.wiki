@@ -24,6 +24,9 @@
 ### Das Party-System
 * [Aufbau des Partysystems]()
 * [Wie es programmiert wurde]()
+### Das Belohnung-System
+* [Aufbau des Belohnungssystems]()
+* [Wie es programmiert wurde]()
 
 ## Sprints
 1. [15. Okt. - 28. Okt.](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/1.-Sprint-(15.-bis-28.-Oktober))
