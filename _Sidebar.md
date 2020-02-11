@@ -8,7 +8,7 @@
 
 ## Detaillierte Erklärung
 ### Server Konfiguration
-* [Aufbau des Servers]()
+* [Aufbau des Servers](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Server---Aufbau)
 * [Konfiguration]()
 ### Authentifikation und das Login-System
 * [Wie kann ich mich einloggen?]()
