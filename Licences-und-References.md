@@ -8,7 +8,8 @@ Mirror Dokumentation für Unity: https://mirror-networking.com/docs/
 Github repository: https://github.com/vis2k/Mirror  
 Mirror Projekt in Asset Store: https://assetstore.unity.com/packages/tools/network/mirror-129321  
 
-### Firebase:
+### Firebase:  
+Für die Authentifizierung und Spieler-Anmeldedaten zu speichern haben wir Firebase verwendet.  
 Firebase Dokumentation: https://firebase.google.com/docs/database/unity/start  
 
 ### Background beim Login-Fenster:
