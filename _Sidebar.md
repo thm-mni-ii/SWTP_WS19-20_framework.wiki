@@ -5,6 +5,8 @@
 * [Unser Git-Repository](https://github.com/thm-mni-ii/SWTP_WS19-20_framework)
 * [Dokumentation](https://thm-mni-ii.github.io/SWTP_WS19-20_framework/)
 * [Framework-Katalog](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Framework-Katalog)
+* [Mockups](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Mockups)
+* [Licences und References](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Licences-und-References)
 
 ## Detaillierte Erklärung
 ### Server Konfiguration
@@ -35,8 +37,3 @@
 1. [26. Nov. - 09. Dez.](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/4.-Sprint-(26.-Nov.-bis-09.-Dez.))
 1. [10. Dez. - 14. Jan.](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/5.-Sprint-(10.-Dez.-bis-14.-Jan.))
 1. [15. Jan. - 11. Feb.](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/6.-Sprint-(15.-Jan.-bis-11.-Feb.))
-
-## Licences-und-References:
-[Mockups](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Mockups)
-[Chat-System Funktionalitäten](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Chat-im-Lobby)
-[Licences und References](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Licences-und-References)
