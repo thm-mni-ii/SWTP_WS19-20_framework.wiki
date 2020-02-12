@@ -10,7 +10,7 @@
 
 ## Detaillierte Erklärung
 ### Server Konfiguration
-* [Aufbau des Servers](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Server---Aufbau)
+* [Aufbau des Servers](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Aufbau-des-Servers)
 * [Konfiguration](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Konfiguration-des-Servers)
 ### Authentifikation und das Login-System
 * [Wie kann ich mich einloggen?](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Wie-kann-ich-mich-einloggen%3F)
