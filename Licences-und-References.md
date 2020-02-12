@@ -13,7 +13,13 @@ Für die Authentifizierung und Spieler-Anmeldedaten zu speichern haben wir Fireb
 Firebase Dokumentation: https://firebase.google.com/docs/database/unity/start  
 
 ### Background beim Login-Fenster:
+https://png.pngtree.com/thumb_back/fw800/background/20190220/ourmid/pngtree-creative-synthesis-know-how-education-book-image_9217.jpg
 
+### Coins:  
+https://assetstore.unity.com/packages/2d/gui/icons/coins-mega-pack-141998  
 
+### Supercyan Character Pack Free Sample:  
+https://assetstore.unity.com/packages/3d/characters/humanoids/character-pack-free-sample-79870  
 
-
+### FX Magic Circle Free:  
+https://assetstore.unity.com/packages/vfx/particles/spells/fx-magic-circle-free-23978
