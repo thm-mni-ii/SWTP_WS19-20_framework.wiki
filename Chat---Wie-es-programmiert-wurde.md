@@ -5,7 +5,7 @@ Den Server finden Sie hier: [Aufbau des Servers](https://github.com/thm-mni-ii/S
 Der Client hat die Aufgabe, dass er die Nachrichten vom Server analysiert oder an den Server schickt.  
 Um die Daten zu verarbeiten, die vom Server gesendet sind, wurde die Methode `public void HandleData(Byte[] data);` verwendet.
 
-### Datentypen sind:
+### Nachrichten-Typen sind:
 Fall 1: Daten sind nur für Server und sollten hier niemals verwendet werden  
 Fall 2: Eine Nachricht empfangen  
 Fall 3: Eine Private Nachricht für speziellen Kunden  
