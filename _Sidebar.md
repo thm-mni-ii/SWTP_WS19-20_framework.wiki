@@ -4,29 +4,29 @@
 * [Pflichtenheft](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Pflichtenheft)
 * [Unser Git-Repository](https://github.com/thm-mni-ii/SWTP_WS19-20_framework)
 * [Dokumentation](https://thm-mni-ii.github.io/SWTP_WS19-20_framework/)
-* [Framework-Katalog]()
+* [Framework-Katalog](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Framework-Katalog)
 
 ## Detaillierte Erklärung
 ### Server Konfiguration
 * [Aufbau des Servers](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Server---Aufbau)
-* [Konfiguration]()
+* [Konfiguration](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Konfiguration-des-Servers)
 ### Authentifikation und das Login-System
-* [Wie kann ich mich einloggen?]()
-* [Aufbau des Login-Systems]()
+* [Wie kann ich mich einloggen?](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Wie-kann-ich-mich-einloggen%3F)
+* [Aufbau des Login-Systems](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Aufbau-des-Login-Systems)
 * [Wie es programmiert wurde](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Login---Wie-es-programmiert-wurde)
 ### Chat
-* [Aufbau des Chats]()
-* [Wie es programmiert wurde]()
+* [Aufbau des Chats](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Aufbau-des-Chats)
+* [Wie es programmiert wurde](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Chat---Wie-es-programmiert-wurde)
 ### Die Lobby
-* [Design]()
-* [Aufbau des Lobbys]()
-* [Wie es programmiert wurde]()
+* [Design](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Design-der-Lobby)
+* [Aufbau der Lobby](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Aufbau-der-Lobby)
+* [Wie es programmiert wurde](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Lobby---Wie-es-programmiert-wurde)
 ### Das Party-System
-* [Aufbau des Partysystems]()
-* [Wie es programmiert wurde]()
+* [Aufbau des Partysystems](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Aufbau-des-Partysystems)
+* [Wie es programmiert wurde](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Party-System---Wie-es-programmiert-wurde)
 ### Das Belohnung-System
-* [Aufbau des Belohnungssystems]()
-* [Wie es programmiert wurde]()
+* [Aufbau des Belohnungssystems](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Aufbau-des-Belohnungssystems)
+* [Wie es programmiert wurde](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Belohnungssystem---Wie-es-programmiert-wurde)
 
 ## Sprints
 1. [15. Okt. - 28. Okt.](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/1.-Sprint-(15.-bis-28.-Oktober))
@@ -36,9 +36,7 @@
 1. [10. Dez. - 14. Jan.](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/5.-Sprint-(10.-Dez.-bis-14.-Jan.))
 1. [15. Jan. - 11. Feb.](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/6.-Sprint-(15.-Jan.-bis-11.-Feb.))
 
-## Mehr Info.:
-* [Verwendung von Mirror](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Verwendung-von-Mirror)
-* [Mockups](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Mockups)
-* [Firebase Datenbank](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Firebase-Datenbank)
-* [Chat-System Funktionalitäten](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Chat-im-Lobby)
-* [Licences und References](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Licences-und-References)
+## Licences-und-References:
+[Mockups](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Mockups)
+[Chat-System Funktionalitäten](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Chat-im-Lobby)
+[Licences und References](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Licences-und-References)
