@@ -3,10 +3,10 @@ Gruppen werden im Partysystem gebildet, um ein Spiel zu starten.
 
 Die Aufgaben des Partysystems sind:
 
-1- Party Erstellung / Löschen nach einer Anfrage (request).
-2- Ein Mitglied zu einer Party hinzufügen / entfernen.
-3- Überprüft, ob alle Parteimitglieder bereit sind.
-4- Startgame Signal geben.
+1. Party Erstellung / Löschen nach einer Anfrage (request).
+2. Ein Mitglied zu einer Party hinzufügen / entfernen.
+3. Überprüft, ob alle Parteimitglieder bereit sind.
+4. Startgame Signal geben.
 
 Die Klasse Party enthalt die Hostname, Aktuelle spieler Anzahl im Party und GameType.
 
