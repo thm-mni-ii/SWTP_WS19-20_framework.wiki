@@ -23,8 +23,8 @@ Das Löschen einer Party durch Verwenden von `partyList.Remove(String Hostname);
 
 ### Mitglieder Hinzufügen / Entfernen
 
-Entfernen durch der Klassen Methode `public void removPlayer(int con)`
-Hinzufügen durch der Klassen Methode  `public void addPlayer(int con, PartyPlayer player)`
+Entfernen durch der Klassen Methode `public void removPlayer(int con)`.
+Hinzufügen durch der Klassen Methode  `public void addPlayer(int con, PartyPlayer player)`.
 
 ### Überprüfen ob alle Spieler bereit sind und Game Starten
 
