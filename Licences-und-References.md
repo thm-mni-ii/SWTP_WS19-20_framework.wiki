@@ -1,7 +1,7 @@
 Hier finden Sie die Lizenzen aller Bilder und References von Technologien, die wir im Projekt verwendet haben:
 
 ### Mirror: 
-Wir haben Mirror als Network API verwendet, da Mirror eine Serverstruktur bietet, welche verschiedene Funktionen beinhaltet. z.B die gesamte Kommunikation zwischen Server und mehreren Spielern die gleichzeitig spielen, Chat System und die Authentifikation der Spieler mit der Firebase-Datenbank.  
+Wir haben Mirror als Network API verwendet, da Mirror eine Serverstruktur bietet, welche verschiedene Funktionen beinhaltet. z.B die Kommunikation über die Bewegungen der Spielern, die gleichzeitig spielen.  
 Mirror ist eine 'High Level' API für Unity, Es macht Networking für Multiplayer-Spiele einfacher und bietet eine große Menge von Bibliotheken und Netzwerkkomponenten an, was für ein Server-Client-Spiel sehr hilfreich ist.  
 
 Mirror Dokumentation für Unity: https://mirror-networking.com/docs/  
