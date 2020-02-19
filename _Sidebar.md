@@ -13,11 +13,12 @@
 ### Server Konfiguration
 * [Aufbau des Servers](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Aufbau-des-Servers)
 * [Konfiguration](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Konfiguration-des-Servers)
-### Authentifikation und das Login-System
+### Die Datenbank und das Login-System
 * [Wie kann ich mich einloggen?](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Wie-kann-ich-mich-einloggen%3F)
-* [Aufbau des Login-Systems](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Aufbau-des-Login-Systems)
 * [Wie es programmiert wurde](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Login---Wie-es-programmiert-wurde)
 * [Wie kann ich die Datenbank ändern?](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Wie-kann-ich-die-Datenbank-%C3%A4ndern%3F)  
+* [Wie sieht unsere Datenbank aus](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Wie-sieht-unsere-Datenbank-aus)  
+
 ### Chat
 * [Aufbau des Chats](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Aufbau-des-Chats)
 * [Wie es programmiert wurde](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Chat---Wie-es-programmiert-wurde)
