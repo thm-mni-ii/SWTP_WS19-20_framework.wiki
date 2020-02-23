@@ -8,6 +8,7 @@
 * [Framework-Katalog](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Framework-Katalog)
 * [Mockups](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Mockups)
 * [Licences und References](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Licences-und-References)
+* [Überblick über den Ablauf der gesamten Sprints](https://miro.com/app/board/o9J_kvJG3Nc=/)
 
 ## Detaillierte Erklärung
 ### Server Konfiguration
