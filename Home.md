@@ -4,7 +4,7 @@ Das Wiki beinhaltet alle Informationen, um das Projekt besser zu verstehen, in d
 Wir haben das Wiki in drei Bereichen geteilt (Allgemeine Info übers Projekt, Detaillierte Erklärung und Sprintsliste).  
 Die befinden sich über die Auflistung rechts. Am Besten fangen Sie mit(Idee vom Projekt) an.
 
-Um einen übersichlichen Überblich über den Ablauf der Sprints zu schaffen [Hier klicken](https://miro.com/app/board/o9J_kvJG3Nc=/)
+Um einen übersichlichen Überblich über den Ablauf der Sprints zu verschaffen [Hier klicken](https://miro.com/app/board/o9J_kvJG3Nc=/)
 ### Issues:
 
 Unter Issues befinden sich die Teilaufgaben, woran wir arbeiten. Jedes Issue ist im Project erstellt, um bessere Überblick über die ganzen Aufgaben zu haben.
