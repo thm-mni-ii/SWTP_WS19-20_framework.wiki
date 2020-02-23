@@ -8,7 +8,6 @@
 * [Framework-Katalog](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Framework-Katalog)
 * [Mockups](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Mockups)
 * [Licences und References](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Licences-und-References)
-* [Überblick über den Ablauf der gesamten Sprints](https://miro.com/app/board/o9J_kvJG3Nc=/)
 
 ## Detaillierte Erklärung
 ### Server Konfiguration
@@ -35,6 +34,7 @@
 * [Wie es programmiert wurde](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Belohnungssystem---Wie-es-programmiert-wurde)
 
 ## Sprints
+[Überblick über den Ablauf der gesamten Sprints](https://miro.com/app/board/o9J_kvJG3Nc=/)
 1. [15. Okt. - 28. Okt.](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/1.-Sprint-(15.-bis-28.-Oktober))
 1. [29. Okt. - 11. Nov.](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/2.-Sprint-(29.-Okt.-bis-11.-Nov.))
 1. [12. Nov. - 25. Nov.](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/3.-Sprint-(12.-Nov.-bis-25.-Nov.))
