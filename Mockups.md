@@ -4,10 +4,10 @@
 
 
 ## Home Page
-![Homepage](https://i.ibb.co/db73SVq/Homepage.jpg)
+![Homepage](https://user-images.githubusercontent.com/16633281/75152892-5ffe1d00-570a-11ea-947d-cbdf2ba76bfa.JPG)
 
 ## Register Page
-![Register](https://i.ibb.co/886s23F/Register.jpg)
+![Register](https://user-images.githubusercontent.com/16633281/75152869-507ed400-570a-11ea-8c72-81d6ad68d6c2.JPG)
 
 ## Lobby
-![Lobby](https://i.ibb.co/HzSbw0j/Lobby.jpg)
+![Lobby](https://user-images.githubusercontent.com/16633281/75152845-4230b800-570a-11ea-9b55-be12a4810a36.JPG)
