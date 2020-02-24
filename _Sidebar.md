@@ -23,7 +23,6 @@
 * [Aufbau des Chats](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Aufbau-des-Chats)
 * [Wie es programmiert wurde](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Chat---Wie-es-programmiert-wurde)
 ### Die Lobby
-* [Design](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Design-der-Lobby)
 * [Aufbau der Lobby](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Aufbau-der-Lobby)
 * [Wie es programmiert wurde](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Lobby---Wie-es-programmiert-wurde)
 ### Das Party-System
