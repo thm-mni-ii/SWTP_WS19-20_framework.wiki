@@ -1,1 +1,10 @@
-Aufbau des Partysystems
+Über das Party System kann der Spieler ein neues Party erstellen oder ein vorhandenes Party betreten.  
+**Es gibt verschiedene Funktionen, die durchgeführt werden können:**  
+1. **Host Party:** erstellt ein neues Spiel, wo die Spieler bzw. die Studenten beitreten können. (Spiel erstellen)
+1. **Hostname eingeben.**
+1. **Join Party:** beitrete ein vorhandenes Spiel durch die Hostname-Eingabe. (Spiel beitreten)
+1. **Leave Party:** Das Party verlassen oder abbrechen (beim Host). 
+1. **Spiel wählen** (z.B. Dixit)
+1. **Ready:** Bestätigung des Eintritts, um das Spiel zu starten. (Eintritt bestätigen)
+1. **Start Game:** Spiel starten.
+
