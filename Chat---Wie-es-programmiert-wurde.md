@@ -12,6 +12,6 @@ Fall 3: Eine Private Nachricht für speziellen Kunden
 Fall 4: Eine Party hosten, um ein neues Party zu erstellen  
 Fall 5: Die Liste vom Server aktualisiert  
 Fall 6: Zu einer Party beitreten  
-Fall 7: Die Party wurde geschlossen.  
+Fall 7: Die Party wurde abgebrochen.  
 Fall 8: Beitritt fehlgeschlagen  
 Fall 9: Die Hostliste aktualisieren  
