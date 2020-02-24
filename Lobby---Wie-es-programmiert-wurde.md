@@ -8,3 +8,5 @@ Der Server sendet die Koordination an alle Spieler, wodurch die Spieler synchron
 Die Erkennung, ob der Spieler auf einen 'Magic-Circle' steht, ist durch die Methode `private void OnTriggerEnter(Collider other)` geschafft. Dadurch wird die entsprechende Module Interface zum Spieler gezeigt.
 
 Die Methode `private void OnTriggerExit(Collider other)` wird aufgerufen, wenn der Spieler den 'Magic-Circle' verlassen hat. Hierdurch wird die Module Interface versteckt.
+
+Der Collider Object ist eigentlich der 'Magic-Circle', davon brauchen wir das 'Tag' `other.gameObject.tag`, damit der entsprechende Modulname gezeigt werden kann. (Das 'Tag' ist der Module Name)
