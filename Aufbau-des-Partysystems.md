@@ -8,3 +8,4 @@
 1. **Ready:** Bestätigung des Eintritts, um das Spiel zu starten. (Eintritt bestätigen)
 1. **Start Game:** Spiel starten.
 
+![0  PartySystem](https://user-images.githubusercontent.com/53947632/75165737-1ec63700-5723-11ea-81e7-6f51a12aba7f.png)
