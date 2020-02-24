@@ -21,4 +21,4 @@ Zusätzlich haben wir ein paar Räume zu der THM-Karte hinzugefügt. Die Räume 
 * Oben links befindet sich das Logout-button. Da kann sich der Spieler ausloggen. (Logout Button) 
 * Und dann ist der Spieler wieder im Login-Fenster. 
 
-![1  Lobby + Host](https://user-images.githubusercontent.com/53947632/75152319-0b0dd700-5709-11ea-9f33-be7a3a2adb90.png)
+![0  Lobby + Host](https://user-images.githubusercontent.com/53947632/75165590-e9b9e480-5722-11ea-92c3-f6b024e923cd.png)
