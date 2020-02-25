@@ -1,4 +1,4 @@
-Über das Party System kann der Spieler eine neue Party erstellen oder ein vorhandene Party betreten.
+Über das Party System kann der Spieler eine neue Party erstellen oder eine vorhandene Party betreten.
 Sobald der Spieler das Magic-Circle anfasst wird das Partysystem-Fenster geöffnet, in dem eine Partytabelle gezeigt werden, deren Spalten aus Name des Spielers, der die Party erstellt hat, und die Zahl der sich in dieser Party befindenden Spieler und die Status des Spieler sowie die Art des erstellter Party besteht. **Außerdem werden folgende Funktionalitäten zur Verfügung gestellt:**   
 1. **Host Party:** erstellt ein neues Spiel, wo die Spieler bzw. die Studenten beitreten können. (Spiel erstellen)
 1. **Hostname eingeben.**
