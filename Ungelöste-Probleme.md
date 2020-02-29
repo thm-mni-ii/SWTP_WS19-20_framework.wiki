@@ -1,6 +1,6 @@
 # zu lösende Probleme:
 
-**1 - Player movement Error Possible cause : Animation
+**1 - Player movement Error Possible cause : Animation**
 
 Debug report:
 
@@ -12,6 +12,7 @@ Are the server and client the exact same project?
 Maybe this OnDeserialize call was meant for another GameObject? The sceneIds can easily get out of sync if the Hierarchy was modified only in the client OR the server. Try rebuilding both.
 
 **2- Error by the 'BelognungSystem' cause : unkown**
+
 Debug report:
 
 KeyNotFoundException: The given key was not present in the dictionary.
