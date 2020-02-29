@@ -29,3 +29,6 @@ https://unitycodemonkey.com/video.php?v=iAbaqGYdnyI
 
 ### Doxygen:  
 http://www.doxygen.nl/index.html
+
+### Shortcuts:
+http://onigirimmo.wikidot.com/game-controls
