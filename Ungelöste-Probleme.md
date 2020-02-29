@@ -1,6 +1,6 @@
 # zu lösende Probleme:
 
-1 - Player movement Error Possible cause : Animation
+**1 - Player movement Error Possible cause : Animation**
 
 Debug report:
 
@@ -10,14 +10,14 @@ Do Mirror.PlayerMovement's OnSerialize and OnDeserialize calls write the same am
 Was there an exception in Mirror.PlayerMovement's OnSerialize/OnDeserialize code?
 Are the server and client the exact same project?
 Maybe this OnDeserialize call was meant for another GameObject? The sceneIds can easily get out of sync if the Hierarchy was modified only in the client OR the server. Try rebuilding both.
-2- Error by the 'BelognungSystem' cause : unkown
+**2- Error by the 'BelognungSystem' cause : unkown**
 Debug report:
 
 KeyNotFoundException: The given key was not present in the dictionary.
 System.Collections.Generic.Dictionary`2[TKey,TValue].get_Item (TKey key) (at <567df3e0919241ba98db88bec4c6696f>:0)
 BelohnungSystem.Update () (at Assets/Framework/Scripts/BelohnungSystem.cs:92)
 
-3- TextInputfield in the GamestartCanvas cause :
+**3- TextInputfield in the GamestartCanvas cause :**
 
 when the Canvas is changed the Focus is automaticly lost. because there is no Focused/Selected GUI after a Canvas change we get an Error.
 Another cause is when the host/leave party buttons are clicked, the InputField is then automaticly Focused.
