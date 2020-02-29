@@ -1,6 +1,6 @@
 # zu lösende Probleme:
 
-**1 - Player movement Error Possible cause : Animation**
+**1 - Player movement Error Possible cause : Animation
 
 Debug report:
 
