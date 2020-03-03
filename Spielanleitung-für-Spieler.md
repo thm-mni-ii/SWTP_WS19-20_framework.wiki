@@ -14,7 +14,8 @@ Mehr Informationen zur Registrierung und Anmeldung finden Sie im [Sprint 3](http
 
 ## Was gibt es alles in der Lobby zu sehen:
 
-![Lobby](https://user-images.githubusercontent.com/16633281/75785929-c74c4a80-5d64-11ea-8e29-5253dc584c12.JPG)
+![Lobby](https://user-images.githubusercontent.com/16633281/75786732-06c76680-5d66-11ea-840d-911a2e33164b.JPG)
+
 
 ### Oben links: 
 
