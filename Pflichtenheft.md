@@ -1,21 +1,22 @@
 # Idee des Projektes
-In diesem Projekt, geht es darum, dass wir ein funktionierbares* Plattform für ein Multiplayer Networ-Spiel zu entwickeln, um die andere Gruppe (Game) das Plattform als Basis für ihr Spiel verwenden zu können.
+In diesem Projekt, geht es darum, dass wir eine funktionierbare* Plattform für ein Multiplayer Network-Spiel zu entwickeln, die die andere Gruppe (Game) als Basis für ihr Spiel verwenden kann.
 
-Funktionierbares Plattform versteht man, dass das Plattform alle Systemanforderungen erfüllt sind und einwandfrei funktioniert.
+*Funktionierbare Plattform heißt, dass die Plattform alle Systemanforderungen erfüllt und einwandfrei funktioniert.
 
-Es wird ein Lobby System für das Game entwickelt, welches folgenden Funktionalitäten beinhaltet:
-* Registrieren und Login System
-* Chat System (Global-und-Privat Chat System)
-* Server-Client Networking System: Alles rund um Networking wird mithilfe von [Mirror](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Verwendung-von-Mirror) verwendet, um die Network-Komponente zwischen dem Server und den Clients verwalten zu können.
+Es wird ein Lobby-System für das Game entwickelt, das folgende Funktionalitäten beinhaltet:
+* Registrieren und Login-System
+* Chat System (global und privat)
+* Server-Client Networking System: Alles rund um Networking wird mithilfe von [Mirror](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Verwendung-von-Mirror) realisiert, um die Network-Komponente zwischen dem Server und den Clients verwalten zu können.
 
 
 # Produktfunktionen
 
 ## 1. Registrieren und Login:
 
-Wenn der Player noch nicht registriert ist, muss er sich erstmal registrieren. Auf „Register“ Button klicken Dann wird ein neues Fenster geöffnet, in dem vier Eingabefelder existieren, wo der Spieler seine Daten, nämlich sein Benutzername, E-Mail-Adresse, und Passwort eingeben soll. 
-Das Passwort muss zwei Mal geschrieben werden, um zu prüfen, dass die Password-Felder übereinstimmen. Außerdem sollen sich in dem gleichen Fenster zwei Buttons befinden, ein Button für die Registrierungsanfrage (mit der Bezeichnung „Register") und ein Button (mit der Bezeichnung „Back“) zum Zurückkehren zum Login-Fenster.
-Nach dem korrekten Ausfüllen der Feldern klickt der Spieler auf "Register", danach wird es automatisch zum Login //gewandelt// mit "Registration Successful" gezeigt.
+Wenn der Player noch nicht registriert ist, muss er sich erstmal registrieren. 
+Der Spieler klickt auf „Register“ Button. Dann wird ein neues Fenster mit vier Eingabefeldern geöffnet. Hier gibt der Spieler seine Daten ein: Benutzername, E-Mail-Adresse und Passwort. 
+Das Passwort muss zwei Mal geschrieben werden, um zu prüfen, dass die Password-Felder übereinstimmen. Außerdem sollen sich in dem gleichen Fenster zwei Buttons befinden: Ein Button für die Registrierungsanfrage (mit der Bezeichnung „Register") und ein Button (mit der Bezeichnung „Back“) zum Zurückkehren zum Login-Fenster.
+Nach dem korrekten Ausfüllen der Felder klickt der Spieler auf "Register", danach wird man automatisch zum Login-Fenster weitergeleitet. Es wird "Registration Successful" angezeigt.
 
 ### Nun gibt es folgende fehlerhafte Szenarios für Registrieren/Login:
 
