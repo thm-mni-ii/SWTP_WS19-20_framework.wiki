@@ -1,4 +1,4 @@
-# zu lösende Probleme:
+# zulösenden Probleme/Bugs:
 
 **1 - Player movement Error Possible cause : Animation**
 
