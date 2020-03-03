@@ -32,6 +32,8 @@
 * [Aufbau des Belohnungssystems](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Aufbau-des-Belohnungssystems)
 * [Wie es programmiert wurde](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Belohnungssystem---Wie-es-programmiert-wurde)
 
+## Verbesserungen und Erweiterungsideen
+
 ## Sprints
 [Überblick über den Ablauf der gesamten Sprints](https://miro.com/app/board/o9J_kvJG3Nc=/)
 1. [15. Okt. - 28. Okt.](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/1.-Sprint-(15.-bis-28.-Oktober))
