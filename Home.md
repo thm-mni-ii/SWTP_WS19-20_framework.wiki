@@ -12,17 +12,17 @@ Um sich einen Überblick über den Ablauf der Sprints zu verschaffen [klicken Si
 
 Die Spielanleitung für Spieler finden Sie rechts bei [Spielanleitung](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Spielanleitung-f%C3%BCr-Spieler).
 
-### _Issues_:
-Unter _Issues _befinden sich die Teilaufgaben, an denen wir arbeiten. Jedes Issue ist im _Project _erstellt, um einen besseren Überblick über die ganzen Aufgaben zu haben.
+### Issues:
+Unter Issues befinden sich die Teilaufgaben, an denen wir arbeiten. Jedes Issue ist im Project erstellt, um einen besseren Überblick über die ganzen Aufgaben zu haben.
 
-**Unter _Projects_ finden Sie drei Sorten von Spalten:**
-* _To Do_: Die Aufgaben, die wir gerade als _Issues _haben.
-* _In Progress_: Woran wir gerade arbeiten.
-* _Done _(je nach Sprint): Die erledigten Aufgaben in Jedem Sprint.  
+**Unter Projects finden Sie drei Sorten von Spalten:**
+* To Do: Die Aufgaben, die wir gerade als Issues haben.
+* In Progress: Woran wir gerade arbeiten.
+* Done (je nach Sprint): Die erledigten Aufgaben in Jedem Sprint.  
 
 ### Organisatorisch:
 **Betreuer:** Dennis Priefer, Leon Peuling, Juri Helmut  
-**Kickoff:**	Oktober 2019  
+**Kickoff:** Oktober 2019  
 **Programmiersprache:**	C#  
 **Framework:** Unity Version 2019.2.12f1  
 
