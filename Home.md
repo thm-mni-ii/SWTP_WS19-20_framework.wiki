@@ -1,20 +1,24 @@
 ## Willkommen zu unserem SWTP_WS19-20_framework wiki!
 
-Das Wiki beinhaltet alle Informationen, um das Projekt besser zu verstehen, in der Zukunft weiter zu entwickeln oder zu bearbeiten.  
-Wir haben das Wiki in drei Bereichen geteilt (Allgemeine Info übers Projekt, Detaillierte Erklärung und Sprintsliste).  
-Die befinden sich über die Auflistung rechts. Am Besten fangen Sie mit "Idee des Projektes" an.
+Das Wiki beinhaltet alle Informationen, um das Projekt besser zu verstehen und in der Zukunft weiter zu entwickeln oder zu bearbeiten.  
+Wir haben das Wiki in drei Bereiche geteilt: 
+1. Allgemeine Information übers Projekt.
+1. Detaillierte Erklärung.
+1. Sprintliste.
 
-Um einen übersichlichen Überblich über den Ablauf der Sprints zu verschaffen [Hier klicken](https://miro.com/app/board/o9J_kvJG3Nc=/)
+Diese befinden sich in der Auflistung rechts. Am Besten fangen Sie mit "Idee des Projektes" an.
 
-Spielanleitung für Spieler finden Sie rechts bei [Spielanleitung](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Spielanleitung-f%C3%BCr-Spieler).
+Um sich einen Überblick über den Ablauf der Sprints zu verschaffen [klicken Sie hier](https://miro.com/app/board/o9J_kvJG3Nc=/)
 
-### Issues:
-Unter Issues befinden sich die Teilaufgaben, woran wir arbeiten. Jedes Issue ist im Project erstellt, um bessere Überblick über die ganzen Aufgaben zu haben.
+Die Spielanleitung für Spieler finden Sie rechts bei [Spielanleitung](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Spielanleitung-f%C3%BCr-Spieler).
 
-**Unter Projects finden drei Sorten von Spalten:**
-* To Do: Die Aufgaben, die wir gerade als Issues haben.
-* In Progress: woran wir gerade arbeiten.
-* Done (je nach Sprint): die erledigten Aufgaben in Jedem Sprint.  
+### _Issues_:
+Unter _Issues _befinden sich die Teilaufgaben, an denen wir arbeiten. Jedes Issue ist im _Project _erstellt, um einen besseren Überblick über die ganzen Aufgaben zu haben.
+
+**Unter _Projects_ finden Sie drei Sorten von Spalten:**
+* _To Do_: Die Aufgaben, die wir gerade als _Issues _haben.
+* _In Progress_: Woran wir gerade arbeiten.
+* _Done _(je nach Sprint): Die erledigten Aufgaben in Jedem Sprint.  
 
 ### Organisatorisch:
 **Betreuer:** Dennis Priefer, Leon Peuling, Juri Helmut  
