@@ -6,7 +6,7 @@ Wir haben das Wiki in drei Bereiche geteilt:
 1. Detaillierte Erklärung.
 1. Sprintliste.
 
-Diese befinden sich in der Auflistung rechts. Am Besten fangen Sie mit "Idee des Projektes" an.
+Diese befinden sich in der Auflistung rechts. Am Besten fangen Sie mit "[Idee des Projektes](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Idee-des-Projektes)" an.
 
 Um sich einen Überblick über den Ablauf der Sprints zu verschaffen [klicken Sie hier](https://miro.com/app/board/o9J_kvJG3Nc=/)
 
