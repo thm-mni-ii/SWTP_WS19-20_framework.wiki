@@ -3,11 +3,11 @@
 * [Idee des Projektes](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Idee-des-Projektes)
 * [Pflichtenheft](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Pflichtenheft)
 * [Unser Git-Repository](https://github.com/thm-mni-ii/SWTP_WS19-20_framework)
+* [Spielanleitung](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Spielanleitung-f%C3%BCr-Spieler)
 * [Dokumentation](https://thm-mni-ii.github.io/SWTP_WS19-20_framework/)
 * [Präsentationen](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Pr%C3%A4sentationen)
-* [Framework-Katalog](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Framework-Katalog)
 * [Mockups](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Mockups)
-* [Licences und References](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Licences-und-References)
+* [Lizenzen und Referenzen](https://github.com/thm-mni-ii/SWTP_WS19-20_framework/wiki/Licences-und-References)
 
 ## Detaillierte Erklärung
 ### Server Konfiguration
