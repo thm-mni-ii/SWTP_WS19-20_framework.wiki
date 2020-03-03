@@ -6,3 +6,4 @@
 * Belohnungssystem erweitern, z.B. Die besten dreien Spieler bekommen eine Krone auf dem Kopf (Gold, Bronze, Silber)
 * Spieler Character nach Geschlecht automatisch ändern (Mann und Frau)
 * Generelles GUI verbesserungen (Chat Design)
+* im Partysystem gibt es die Möglichkeit mehrere Spiele zu addieren, sodass die Spieler vor dem Start eines Spieles einen Spielart auswählen können.
