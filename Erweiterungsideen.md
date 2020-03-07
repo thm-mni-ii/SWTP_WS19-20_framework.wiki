@@ -7,3 +7,6 @@
 * Spieler Character nach Geschlecht automatisch ändern (Mann und Frau)
 * Generelles GUI verbesserungen (Chat Design)
 * im Partysystem gibt es die Möglichkeit mehrere Spiele zu addieren, sodass die Spieler vor dem Start eines Spieles einen Spielart auswählen können.
+* Eingabefeld für Hostname addieren, so dass der Hoster eines Spieles den Hostname bestimmen kann.
+* Spieler zu einer erstellten Party einladen und benachrichtigen.
+* Die Möglichkeit der Spieler in der Lobby Live miteinander zu sprechen (Audio Chat) ;) 
