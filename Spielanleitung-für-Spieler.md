@@ -1,5 +1,7 @@
 ## Spielanleitung für Spieler:
-XX Die Reinfolge ist hier wichtig, die Schritte sind XX
+
+**Die Reinfolge der Schritten ist hier wichtig.**
+
 1. **Die Registrierung:**
 Um überhaupt spielen zu dürfen, muss der Spieler sich erstmal registrieren. Dabei sind folgende Daten notwendig: ein Benutzername, eine gültige E-Mail-Adresse, ein Password (2 Mal eingeben).
 
