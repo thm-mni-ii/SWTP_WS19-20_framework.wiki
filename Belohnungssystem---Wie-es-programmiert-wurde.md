@@ -1,4 +1,4 @@
-Das Belohnungssystem besteht aus mehreren Funktionen, die Aufgaben haben, Informationen wie den score des Spielers aus der Datenbank abrufen und in der Liste der besten Spieler anzeigen.  
+Das Belohnungssystem besteht aus mehreren Funktionen, die die Aufgaben haben, Informationen wie der Score des Spielers aus der Datenbank abzurufen und in der Liste der besten Spieler anzuzeigen.  
 
 ### Auf die Datenbank zugreifen:  
 Durch die Methode `public void updateUsersScores();` werden die Informationen aus der Datenbank abgerufen und in `public Dictionary<string, int> usersScores;` gespeichert.  
